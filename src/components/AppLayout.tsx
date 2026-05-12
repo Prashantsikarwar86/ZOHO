@@ -100,7 +100,7 @@ export function AppLayout() {
           })}
         </nav>
         <div className="relative px-5 py-4 border-t border-cyan-500/20 text-[11px] text-cyan-200/40">
-          v1.0 · Made with Lovable
+          v1.0
         </div>
       </aside>
       <main className="flex-1 min-w-0 relative z-10">
