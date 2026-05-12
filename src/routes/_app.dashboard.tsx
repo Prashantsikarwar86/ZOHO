@@ -124,12 +124,12 @@ function DashboardPage() {
       {/* Statistics Cards */}
       <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
         {[
-          { icon: TrendingUp, label: "Total Deals", value: total.toLocaleString(), color: "cyan", delay: 0 },
-          { icon: TrendingUp, label: "Won Deals", value: won.length.toLocaleString(), color: "green", delay: 100 },
-          { icon: TrendingDown, label: "Lost Deals", value: lost.length.toLocaleString(), color: "red", delay: 200 },
-          { icon: Clock, label: "Pending", value: open.length.toLocaleString(), color: "yellow", delay: 300 },
-          { icon: DollarSign, label: "Revenue", value: `₹${totalRevenue.toLocaleString()}`, color: "cyan", delay: 400 },
-          { icon: Target, label: "Avg Probability", value: `${avgProbability}%`, color: "cyan", delay: 500 }
+          { icon: TrendingUp, label: "Total Deals", value: total.toLocaleString(), color: "cyan" as const, delay: 0 },
+          { icon: TrendingUp, label: "Won Deals", value: won.length.toLocaleString(), color: "green" as const, delay: 100 },
+          { icon: TrendingDown, label: "Lost Deals", value: lost.length.toLocaleString(), color: "red" as const, delay: 200 },
+          { icon: Clock, label: "Pending", value: open.length.toLocaleString(), color: "yellow" as const, delay: 300 },
+          { icon: DollarSign, label: "Revenue", value: `₹${totalRevenue.toLocaleString()}`, color: "cyan" as const, delay: 400 },
+          { icon: Target, label: "Avg Probability", value: `${avgProbability}%`, color: "cyan" as const, delay: 500 }
         ].map((stat, index) => (
           <StatCard
             key={index}
